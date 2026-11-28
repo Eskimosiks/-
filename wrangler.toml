@@ -1,0 +1,21 @@
+name = "telegram-task-agent"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+TZ_NAME = "Europe/Warsaw"
+MODEL = "claude-sonnet-5-5"
+EFFORT = "low"
+ALLOWED_USERS = "1303873389"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "task-agent"
+database_id = "REPLACE_AFTER_D1_CREATE"
+
+[triggers]
+crons = ["* * * * *"]
+
+[observability]
+enabled = true

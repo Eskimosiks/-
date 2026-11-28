@@ -1,6 +1,6 @@
-__pycache__/
+node_modules/
+.wrangler/
+.dev.vars
 *.db
-*.db-wal
-*.db-shm
-.env
-.pytest_cache/
+*.db-*
+__pycache__/
