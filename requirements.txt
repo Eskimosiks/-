@@ -1,0 +1,2 @@
+pyTelegramBotAPI>=4.14
+tzdata; sys_platform == "win32"
