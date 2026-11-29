@@ -12,7 +12,7 @@ ALLOWED_USERS = "1303873389"
 [[d1_databases]]
 binding = "DB"
 database_name = "task-agent"
-database_id = "REPLACE_AFTER_D1_CREATE"
+database_id = "58f95aaf-f609-4e1e-b8a7-4788c0f9b512"
 
 [triggers]
 crons = ["* * * * *"]
