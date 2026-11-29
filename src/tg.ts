@@ -14,7 +14,7 @@ export async function tg(env: Env, method: string, body: Record<string, unknown>
   return j;
 }
 
-const ALLOWED_TAGS = /<\/?(?:b|i|s|u|code)>/g;
+const ALLOWED_TAGS = /<\/?(?:b|i|s|u|code|blockquote)(?: expandable)?>/g;
 export const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 /** Экранирует всё, кроме разрешённых тегов. */

@@ -14,6 +14,9 @@ binding = "DB"
 database_name = "task-agent"
 database_id = "58f95aaf-f609-4e1e-b8a7-4788c0f9b512"
 
+[ai]
+binding = "AI"
+
 [triggers]
 crons = ["* * * * *"]
 
